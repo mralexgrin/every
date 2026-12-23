@@ -1,0 +1,10 @@
+{
+  "name": "every",
+  "main": "src/index.js",
+  "compatibility_date": "2026-12-01",
+  "compatibility_flags": ["nodejs_compat"],
+  "vars": { "SITE": "https://mralexgrin.github.io", "DAILY_LIMIT": "20" },
+  // Created on first deploy.
+  "kv_namespaces": [{ "binding": "TIMELINES" }],
+  "ratelimits": [{ "name": "PER_PERSON", "namespace_id": "2201", "simple": { "limit": 3, "period": 60 } }]
+}

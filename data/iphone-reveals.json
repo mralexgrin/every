@@ -1,0 +1,168 @@
+{
+ "id": "iphone-reveals",
+ "title": "flagship iPhone reveal",
+ "noun": "reveals",
+ "accent": "#0b63ce",
+ "events": [
+  {
+   "date": "2007-01-09",
+   "title": "iPhone",
+   "detail": "Steve Jobs at Macworld: an iPod, a phone and an internet communicator.",
+   "video": "MnrJzXM7a6o",
+   "channel": "John Schroter",
+   "seconds": 620
+  },
+  {
+   "date": "2008-06-09",
+   "title": "iPhone 3G",
+   "detail": "Faster data, half the price.",
+   "video": "4yVQJ6jJPak",
+   "channel": "CNET",
+   "seconds": 302
+  },
+  {
+   "date": "2009-06-08",
+   "title": "iPhone 3GS",
+   "detail": "The S stands for speed.",
+   "video": "5cvTRjPnV8c",
+   "channel": "Sven88bac",
+   "seconds": 541
+  },
+  {
+   "date": "2010-06-07",
+   "title": "iPhone 4",
+   "detail": "Glass, steel and the Retina display.",
+   "video": "wn3OCIcE8ds",
+   "channel": "CNET",
+   "seconds": 290
+  },
+  {
+   "date": "2011-10-04",
+   "title": "iPhone 4S",
+   "detail": "Siri arrives, and Tim Cook hosts.",
+   "video": "dhdmZ7iNZYo",
+   "channel": "hrsvijet",
+   "seconds": 5834
+  },
+  {
+   "date": "2012-09-12",
+   "title": "iPhone 5",
+   "detail": "A taller screen and the Lightning port.",
+   "video": "V4gC4Z-fx5k",
+   "channel": "KirpitchTV",
+   "seconds": 1937
+  },
+  {
+   "date": "2013-09-10",
+   "title": "iPhone 5s",
+   "detail": "Touch ID.",
+   "video": "yBX-KpMoxYk",
+   "channel": "Apple",
+   "seconds": 5212
+  },
+  {
+   "date": "2014-09-09",
+   "title": "iPhone 6",
+   "detail": "Bigger, and bigger again with the Plus.",
+   "video": "38IqQpwPe7s",
+   "channel": "Apple",
+   "seconds": 7406
+  },
+  {
+   "date": "2015-09-09",
+   "title": "iPhone 6s",
+   "detail": "3D Touch.",
+   "video": "0qwALOOvUik",
+   "channel": "Apple",
+   "seconds": 8385
+  },
+  {
+   "date": "2016-09-07",
+   "title": "iPhone 7",
+   "detail": "The headphone jack goes.",
+   "video": "NS0txu_Kzl8",
+   "channel": "Apple",
+   "seconds": 7156
+  },
+  {
+   "date": "2017-09-12",
+   "title": "iPhone X",
+   "detail": "The home button goes. Face ID arrives.",
+   "video": "aEoVcYQ8caM",
+   "channel": "Global News",
+   "seconds": 2085
+  },
+  {
+   "date": "2018-09-12",
+   "title": "iPhone XS",
+   "detail": "With the larger Max and the colorful XR.",
+   "video": "wFTmQ27S7OQ",
+   "channel": "Apple",
+   "seconds": 6434
+  },
+  {
+   "date": "2019-09-10",
+   "title": "iPhone 11",
+   "detail": "The first iPhone called Pro.",
+   "video": "-rAeqN-Q7x4",
+   "channel": "Apple",
+   "seconds": 6139
+  },
+  {
+   "date": "2020-10-13",
+   "title": "iPhone 12",
+   "detail": "5G, flat edges and MagSafe.",
+   "video": "KR0g-1hnQPA",
+   "channel": "Apple",
+   "seconds": 4259
+  },
+  {
+   "date": "2021-09-14",
+   "title": "iPhone 13",
+   "detail": "Cinematic mode and a smaller notch.",
+   "video": "EvGOlAkLSLw",
+   "channel": "Apple",
+   "seconds": 4727
+  },
+  {
+   "date": "2022-09-07",
+   "title": "iPhone 14",
+   "detail": "The Dynamic Island.",
+   "video": "ux6zXguiqxM",
+   "channel": "Apple",
+   "seconds": 5699
+  },
+  {
+   "date": "2023-09-12",
+   "title": "iPhone 15",
+   "detail": "Titanium and USB-C.",
+   "video": "ZiP1l7jlIIA",
+   "channel": "Apple",
+   "seconds": 4976
+  },
+  {
+   "date": "2024-09-09",
+   "title": "iPhone 16",
+   "detail": "Camera Control.",
+   "video": "uarNiSl_uh4",
+   "channel": "Apple",
+   "seconds": 5930
+  },
+  {
+   "date": "2025-09-09",
+   "title": "iPhone 17",
+   "detail": "With the thin iPhone Air.",
+   "video": "H3KnMyojEQU",
+   "channel": "Apple",
+   "seconds": 4317
+  },
+  {
+   "date": "2026-09-09",
+   "title": "iPhone 18 Pro",
+   "detail": "And the first folding iPhone, the Duo.",
+   "video": "39BalPDuTo0",
+   "channel": "Apple",
+   "seconds": 4638
+  }
+ ]
+}
